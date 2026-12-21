@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://uros-sudo.github.io/sitemap.xml
+Sitemap: https://uros-sudo.github.io/Uros-Filipovic-IT-2026/sitemap.xml
